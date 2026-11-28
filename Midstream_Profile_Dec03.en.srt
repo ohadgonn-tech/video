@@ -1,0 +1,187 @@
+1
+00:00:00,430 --> 00:00:05,180
+Every gas day, gas controllers and
+midstream analysts face the same question.
+
+2
+00:00:05,560 --> 00:00:09,550
+How much gas can each supplier
+send on each route, hour by hour?
+
+3
+00:00:10,580 --> 00:00:12,800
+Allocations and renominations used to mean
+
+4
+00:00:12,800 --> 00:00:15,340
+working through those decisions by hand in Excel.
+
+5
+00:00:17,670 --> 00:00:20,910
+I used Microsoft Copilot to turn the rules in that workbook
+
+6
+00:00:20,910 --> 00:00:23,030
+into an automated allocation tool.
+
+7
+00:00:25,330 --> 00:00:29,260
+Each round of development turned
+another operating rule into VBA.
+
+8
+00:00:29,260 --> 00:00:30,880
+Each test helped refine it.
+
+9
+00:00:32,150 --> 00:00:35,860
+The result is this tool: Midstream Auto Allocation Tool,
+
+10
+00:00:35,860 --> 00:00:38,940
+a rules-based allocation engine now used in production.
+
+11
+00:00:39,270 --> 00:00:41,230
+This simulation uses fictional data
+
+12
+00:00:41,230 --> 00:00:43,980
+for the gas day of December 3, 2026.
+
+13
+00:00:45,910 --> 00:00:48,260
+On the dispatching panel, the operator enters
+
+14
+00:00:48,260 --> 00:00:50,690
+the gas available from Tamar and Leviathan.
+
+15
+00:00:53,230 --> 00:00:54,720
+The panel totals those quantities
+
+16
+00:00:54,720 --> 00:00:59,090
+and shows how the FAJR Industrial
+nomination is distributed across the day.
+
+17
+00:01:01,530 --> 00:01:04,520
+The operator enters the quantities requested by NEPCO.
+
+18
+00:01:04,520 --> 00:01:06,220
+They can vary from hour to hour,
+
+19
+00:01:06,220 --> 00:01:08,270
+and the panel calculates the daily total.
+
+20
+00:01:12,780 --> 00:01:16,210
+With the inputs in place, the
+operator starts the allocation.
+
+21
+00:01:16,210 --> 00:01:19,240
+The engine applies the contract
+priorities and route limits.
+
+22
+00:01:22,080 --> 00:01:24,170
+The summary shows how the gas was divided
+
+23
+00:01:24,170 --> 00:01:27,680
+between suppliers and destinations,
+and how much remains available.
+
+24
+00:01:32,630 --> 00:01:35,090
+Built-in checks then look for conflicts.
+
+25
+00:01:35,090 --> 00:01:38,510
+In this run, validation finds no blocking failures.
+
+26
+00:01:40,680 --> 00:01:43,240
+The approved profile is copied to the main sheet,
+
+27
+00:01:43,240 --> 00:01:44,800
+ready for the operator to review.
+
+28
+00:01:48,380 --> 00:01:51,770
+The completed profile shows both schedules side by side.
+
+29
+00:01:51,770 --> 00:01:54,760
+One follows the gas day in Egypt, the other in Israel.
+
+30
+00:01:58,480 --> 00:02:00,950
+Each row represents one hour.
+
+31
+00:02:00,950 --> 00:02:04,510
+Follow a route down the page, and
+its daily total appears at the bottom.
+
+32
+00:02:08,530 --> 00:02:12,500
+During the simulated export, the
+runtime monitor shows the current task
+
+33
+00:02:12,500 --> 00:02:14,720
+and records the outcome of every step.
+
+34
+00:02:18,230 --> 00:02:21,950
+The operator can see which steps passed
+and whether anything needs attention.
+
+35
+00:02:25,180 --> 00:02:27,800
+All 11 export steps pass.
+
+36
+00:02:27,800 --> 00:02:30,650
+The export is simulated, so no emails go out.
+
+37
+00:02:33,580 --> 00:02:35,880
+Ending the simulation restores the workbook
+
+38
+00:02:35,880 --> 00:02:38,320
+to the production state captured at the start.
+
+39
+00:02:38,320 --> 00:02:39,870
+The test entries are cleared.
+
+40
+00:02:43,230 --> 00:02:46,220
+For controllers, that means fewer manual steps
+
+41
+00:02:46,220 --> 00:02:49,010
+and a chance to catch errors
+before they affect operations.
+
+42
+00:02:51,880 --> 00:02:54,990
+The operating knowledge came
+from the people who do this work.
+
+43
+00:02:54,990 --> 00:02:57,900
+AI helped turn that knowledge into a working solution.
+
+44
+00:02:59,700 --> 00:03:00,880
+Thank you for watching.
